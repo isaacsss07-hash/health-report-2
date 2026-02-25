@@ -1,7 +1,5 @@
 'use client';
 
-// 🔧 IMPORTANT:
-// Paste your full Canvas React code below this line
 // import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
